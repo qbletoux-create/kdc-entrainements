@@ -12,8 +12,8 @@ Application statique (une seule page HTML, aucun serveur, aucune dépendance) po
 - **Tout le logiciel tient dans un seul fichier : `index.html`.** Page en ligne : https://qbletoux-create.github.io/kdc-entrainements/
 - **La branche `main` est la version utilisée par les coachs** : tout ce qui y arrive est publié automatiquement, en quelques minutes.
 - **Toujours repartir de la dernière version** de `main`, jamais d'une copie gardée sur son ordinateur ou son Drive.
-- **Travailler sur une branche**, puis ouvrir une demande de fusion (*pull request*) pour relecture avant mise en ligne.
-- **Avant de proposer**, ouvrir `index.html` dans son navigateur et vérifier : créer et modifier un exercice, composer une séance, exporter en PDF et en Word, dessiner et recharger un schéma (animé ou non).
+- **L'auteur d'origine du programme modifie `main` directement**, sans demande de relecture.
+- **Avant de mettre en ligne**, ouvrir `index.html` dans son navigateur et vérifier : créer et modifier un exercice, composer une séance, exporter en PDF et en Word, dessiner et recharger un schéma (animé ou non).
 - **Ne pas retirer** la synchro entre coachs ni l'échappement des textes saisis (`escapeHtml`, protection de sécurité).
 - **Le dépôt est public** : ne jamais y mettre la clé de synchro, un mot de passe ou des informations sur les licenciés.
 - **Pendant les essais, ne pas saisir la clé de synchro** : les données de test partiraient chez tous les coachs.
