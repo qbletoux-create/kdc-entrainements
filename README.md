@@ -7,6 +7,17 @@ Application statique (une seule page HTML, aucun serveur, aucune dépendance) po
 - **Schémas tactiques** : dessiner sur le terrain de dodgeball officiel avec joueurs, plots, flèches, zones, textes et notes.
 - **Export PDF** : chaque séance sauvegardée peut être exportée en PDF (via l'impression native du navigateur) avec sommaire cliquable, prêt à imprimer ou partager.
 
+## Pour contribuer (à lire avant de modifier)
+
+- **Tout le logiciel tient dans un seul fichier : `index.html`.** Page en ligne : https://qbletoux-create.github.io/kdc-entrainements/
+- **La branche `main` est la version utilisée par les coachs** : tout ce qui y arrive est publié automatiquement, en quelques minutes.
+- **Toujours repartir de la dernière version** de `main`, jamais d'une copie gardée sur son ordinateur ou son Drive.
+- **Travailler sur une branche**, puis ouvrir une demande de fusion (*pull request*) pour relecture avant mise en ligne.
+- **Avant de proposer**, ouvrir `index.html` dans son navigateur et vérifier : créer et modifier un exercice, composer une séance, exporter en PDF et en Word, dessiner et recharger un schéma (animé ou non).
+- **Ne pas retirer** la synchro entre coachs ni l'échappement des textes saisis (`escapeHtml`, protection de sécurité).
+- **Le dépôt est public** : ne jamais y mettre la clé de synchro, un mot de passe ou des informations sur les licenciés.
+- **Pendant les essais, ne pas saisir la clé de synchro** : les données de test partiraient chez tous les coachs.
+
 ## Utilisation
 
 Aucune installation : ouvrez `index.html` dans un navigateur, ou servez le dossier avec n'importe quel serveur statique (GitHub Pages, par exemple).
