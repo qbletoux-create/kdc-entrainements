@@ -73,6 +73,10 @@ Les exercices, schémas et séances sont partagés entre tous les coachs via un 
 - **Export en vrai PDF plutôt qu'en faux `.doc`** : l'export de séance ouvrait un fichier `.doc` (en réalité du HTML) que Word interprétait mal — mise en page cassée entre les pages, image du schéma étirée et floue. Le bouton « 📄 PDF » déclenche maintenant l'impression native du navigateur (l'utilisateur choisit « Enregistrer en PDF » comme imprimante) : rendu net, pagination correctement respectée, sans dépendance externe.
 - **Cartes d'exercice repliées par défaut** : but, objectifs, consignes et schéma associé étaient toujours affichés en entier, ce qui limitait la grille à 3-4 exercices visibles à l'écran. Une carte ne montre plus par défaut que le nom, la catégorie et la durée ; un bouton « ▾ Détails » déplie le reste au clic (avec, à l'intérieur, les consignes longues toujours tronquées à 5 lignes avec « Lire la suite »). Résultat : deux fois plus d'exercices visibles sans défiler.
 
+- **Schémas animés** (apport d'un coach) : un schéma peut compter plusieurs étapes (➕ Étape, puis ✋ Déplacer), rejouées avec ▶ Lecture (vitesse, boucle). La miniature et les exports PDF/Word montrent l'étape 1. Pour la synchro, les étapes voyagent dans le champ `elements` (élément de type `_anim`), sans changement côté n8n.
+- **Bulles et symboles de mains** : outil 💬 Bulle, avec une palette de symboles à insérer.
+- **Supprimer un élément** précis (❌) au lieu d'annuler jusqu'à lui.
+
 ## Limites connues / axes d'amélioration
 
 - **Pas de fusion fine en cas de modifications concurrentes** (voir section Synchronisation ci-dessus) — dernier "Actualiser" gagne.
